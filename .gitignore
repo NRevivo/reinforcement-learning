@@ -1,0 +1,24 @@
+# Course material and trained models (provided by the staff / produced at runtime)
+pool.npz
+self_eval.py
+*.pt
+*.pt2
+*.pth
+expert_ppo.zip
+logs/
+videos/
+
+# Submission files (contain ID numbers)
+details.txt
+report_*.pdf
+HW*_*.zip
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store

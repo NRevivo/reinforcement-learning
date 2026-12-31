@@ -1,0 +1,10 @@
+numpy==2.4.6
+torch==2.14.1
+gymnasium==1.4.0
+box2d==2.3.10
+pygame==2.6.1
+stable-baselines3==2.9.2
+matplotlib==3.10.0
+imageio==2.38.1
+imageio-ffmpeg==0.8.1
+jupyter
