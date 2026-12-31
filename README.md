@@ -4,7 +4,7 @@ Coursework from a graduate course on **Reinforcement Learning** (M.Sc., 2027 A).
 
 | # | Project | Methods | Highlights |
 |---|---------|---------|------------|
-| 1 | [Imitation Learning on LunarLander](hw1-imitation-learning/) | PPO expert, behavioral cloning, dataset selection (k-means medoids, decision-boundary margins) | An agent trained on only **100 state-action pairs** averages a return of **282** and solves 99% of 200 unseen episodes |
+| 1 | [Imitation Learning on LunarLander](hw1-imitation-learning/) | PPO expert, behavioral cloning, dataset selection (k-means medoids, decision-boundary margins) | An agent trained on only **100 state-action pairs** averages a return of **282** and solves 99% of 200 unseen episodes; **ranked 4th of 27** in the course competition |
 
 <p align="center">
   <img src="hw1-imitation-learning/assets/policies.gif" width="100%"><br>

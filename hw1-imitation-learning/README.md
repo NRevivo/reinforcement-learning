@@ -26,6 +26,8 @@ A return of 200 or more counts as solved. All policies play their most probable 
 
 The last two rows learn from a pool recorded by the course staff's expert, which is stronger than ours (mean return 284.9). They were also tested on different seeds from the first two, so compare within each pair of rows. The ± is the standard deviation over episodes.
 
+**Course competition:** the final agent ranked **4th of 27**, with a mean return of **283.8** on private seeds that we never saw.
+
 ## Which examples matter?
 
 The pool is very unbalanced: the two side engines are only 4.9% and 5.0% of the actions, and 29% of the rows are recorded when the lander already touches the ground.
