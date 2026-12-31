@@ -28,6 +28,19 @@ The last two rows learn from a pool recorded by the course staff's expert, which
 
 **Course competition:** the final agent ranked **4th of 27**, with a mean return of **283.8** on private seeds that we never saw.
 
+## Why does the imitation match the expert?
+
+The imitation scored 2.6 points higher than the expert it learned from. To see why, we compared them episode by episode on the same 100 seeds ([expert_vs_imitation.py](expert_vs_imitation.py), written after the submission).
+
+<p align="center"><img src="assets/expert_vs_imitation.png" width="90%"></p>
+
+- **They fly almost the same episodes.** The returns are within 5 points of each other in 86 of the 100 episodes, with a median difference of 0.2.
+- **They disagree only where it hardly matters to the expert.** On the states the imitation visits, it picks the expert's action 97.8% of the time. In 97% of the disagreements, the expert's two best actions are less than 0.02 apart in probability; this is true of only 14% of all states.
+- **Two episodes explain the higher score.** In seeds 1071 and 1096 the expert lands, then keeps switching between "do nothing" and the right engine until time runs out. The imitation finishes both, which gains about 120 points each. Without these two episodes the averages are 255.0 and 255.3.
+- **The imitation did not fix this flaw, it copied it.** It gets stuck in the same way in seed 1094. When it takes over from the expert in the stuck position, it stays stuck in all three of the expert's timeouts. In the two episodes it finished, it had landed in a slightly different position.
+
+So the imitation is as good as the expert, not better: the small advantage comes from two landings.
+
 ## Which examples matter?
 
 The pool is very unbalanced: the two side engines are only 4.9% and 5.0% of the actions, and 29% of the rows are recorded when the lander already touches the ground.
@@ -75,4 +88,4 @@ What we learned on the selection seeds:
 
 ## Running
 
-The notebook needs two files from the course staff that are not in this repository: `pool.npz` (parts B4 and B5) and `self_eval.py` (the last cell). Parts A to B3 run without them. Training the expert takes about 20 minutes on Colab.
+The notebook needs two files from the course staff that are not in this repository: `pool.npz` (parts B4 and B5) and `self_eval.py` (the last cell). Parts A to B3 run without them. `expert_vs_imitation.py` needs only `expert_ppo.zip`, which Part A saves. Training the expert takes about 20 minutes on Colab.

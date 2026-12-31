@@ -23,6 +23,7 @@ Coursework from a graduate course on **Reinforcement Learning** (M.Sc., 2027 A).
 .
 ├── hw1-imitation-learning/
 │   ├── imitation_learning_lunar_lander.ipynb   # expert, imitation, data study and final agent
+│   ├── expert_vs_imitation.py                  # follow-up: why the imitation matches the expert
 │   └── assets/                                 # result figures used in the README
 ├── hw2-tabular-rl/
 │   ├── tabular_rl_minigrid.ipynb               # algorithms, studies and final agent
@@ -47,5 +48,5 @@ jupyter notebook
 The assignments were done in pairs. The notebook templates, the environments and helper functions in them, and the demonstration pool of HW1 were provided by the course staff.
 
 **AI usage:** the course allowed AI tools with disclosure.
-- **HW1:** Google Antigravity (Gemini), for implementation and debugging, for structuring the ablation experiments, and for editing the report.
+- **HW1:** Google Antigravity (Gemini), for implementation and debugging, for structuring the ablation experiments, and for editing the report. Claude, for the follow-up analysis in `expert_vs_imitation.py`.
 - **HW2:** Claude and Gemini. Claude for implementation, debugging, iterating on the reward shaping and hyperparameters, and drafting text; Gemini for reviewing the work and polishing the wording.
