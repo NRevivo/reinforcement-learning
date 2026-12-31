@@ -1,6 +1,7 @@
 # Course material and trained models (provided by the staff / produced at runtime)
 pool.npz
 self_eval.py
+table.json
 *.pt
 *.pt2
 *.pth
